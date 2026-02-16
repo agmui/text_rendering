@@ -174,7 +174,7 @@ const char *usage_str =
 int main(int argc, char *argv[]) {
     bin_name = argv[0];
     int opt;
-    while ((opt = getopt(argc, argv, ":s:r:c:")) != -1) {
+    while ((opt = getopt(argc, argv, ":s:r:c:h")) != -1) {
         switch (opt) {
             case 's':
                 char *endptr;

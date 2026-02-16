@@ -35,7 +35,8 @@ const char *usage_str =
         "\n"
         "OPTIONS:\n"
         "    -s <font size>            set font size\n"
-        "    -o <output file>          output file (supports: png, bmp, tga, jpg, pgm, ppm)\n";
+        "    -o <output file>          output file (supports: png, bmp, tga, jpg, pgm, ppm)\n"
+        "    -h                        help text\n";
 
 float font_size = 30;
 char *output_file_path = "output.png";
@@ -43,7 +44,7 @@ enum filetype output_type = png;
 
 int main(int argc, char *argv[]) {
     int opt;
-    while ((opt = getopt(argc, argv, ":s:o:")) != -1) {
+    while ((opt = getopt(argc, argv, ":s:o:h")) != -1) {
         switch (opt) {
             case 's':
                 char *endptr;
@@ -76,6 +77,9 @@ int main(int argc, char *argv[]) {
                     exit(2);
                 }
                 break;
+            case 'h':
+                printf(usage_str, argv[0], argv[0]);
+                exit(0);
             case ':':
                 fprintf(stderr, "option -%c needs a value\n", optopt);
                 break;

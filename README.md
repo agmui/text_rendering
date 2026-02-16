@@ -1,14 +1,20 @@
 # C text renderer
 
+> Originally inspired by [Sebastian Lague's video](https://www.youtube.com/watch?v=SO83KQuuZvg)
+
 ![comic_sans_demo](./pics/comic_sans_demo.png)
 ![glyf_debug_demo](./pics/glyf_debug_demo.png)
 
 ## Building
 
+installing meson:
 ```bash
-meson setup builddir
+sudo apt-get install python3 ninja-build meson
+```
+building project:
+```bash
+meson setup builddir --buildtype=release
 cd builddir
-meson configure --buildtype release
 meson compile
 ```
 

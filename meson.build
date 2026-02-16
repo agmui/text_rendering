@@ -38,7 +38,7 @@ table_preview = executable('table-preview', ['demos/table-preview/main.c'],
                            dependencies : [m_dep, raylib],
                            install : true)
 
-texture2ppm = executable('texture2ppm', ['demos/texture2ppm/main.c'],
+ttf2img = executable('ttf2img', ['demos/ttf2img/main.c'],
                          link_with : lib,
                          dependencies : [m_dep],
                          install : true)
